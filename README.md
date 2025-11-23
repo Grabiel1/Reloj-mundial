@@ -16,7 +16,7 @@ Reloj de escritorio offline con múltiples zonas horarias personalizables y fond
 
 ## 🚀 Demo en Vivo
 
-[Ver Reloj Mundial](https://grabiel1.github.io/reloj-mundial/)
+[Ver Reloj Mundial](https://grabiel1.github.io/Reloj-mundial/)
 
 ## 🌏 Ciudades Incluidas
 
